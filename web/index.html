@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="color-scheme" content="normal" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Black Market</title>
+  <link rel="stylesheet" href="style.css?v=126" />
+</head>
+<body>
+  <div id="bm-root">
+    <!-- Rotating background art stage (videos + stills with fade-to-black transitions) -->
+    <div id="bm-bg-stage" class="bm-bg-stage" aria-hidden="true">
+      <video id="bm-bg-video" class="bm-bg-media" muted loop playsinline preload="metadata"></video>
+      <img id="bm-bg-image" class="bm-bg-media" alt="" />
+      <div id="bm-bg-fade" class="bm-bg-fade"></div>
+      <div class="bm-bg-vignette"></div>
+    </div>
+
+    <!-- Fullscreen intro cutscene into the Black Market -->
+    <div id="bm-intro" class="bm-intro" aria-hidden="true">
+      <video id="bm-intro-video" class="bm-intro-video" playsinline preload="none"></video>
+      <div class="bm-intro-hud">
+        <span class="bm-intro-tag">ENTERING BLACK MARKET</span>
+        <button id="bmIntroSkip" type="button" class="bm-intro-skip">SKIP [SPACE]</button>
+      </div>
+    </div>
+
+    <!-- Global fade-to-black transition veil between cutscene and market -->
+    <div id="bm-fade-veil" class="bm-fade-veil" aria-hidden="true"></div>
+
+    <div class="bm-scan" aria-hidden="true"></div>
+
+    <div class="bm-frame">
+      <!-- LEFT RAIL: brand, art, category tabs -->
+      <aside class="bm-left">
+        <div class="bm-brand">
+          <span class="bm-tag">RealitySucksRP</span>
+          <h1 class="bm-title">BLACK<span>MARKET</span></h1>
+          <span class="bm-sub">encrypted dealer terminal</span>
+        </div>
+
+        <div class="bm-leftart" aria-hidden="true">
+          <div class="bm-leftart-fade"></div>
+        </div>
+
+        <nav id="categoryTabs" class="bm-tabs" aria-label="Categories"></nav>
+
+        <div class="bm-leftfoot">
+          <span class="bm-dot"></span>
+          <span>link secure</span>
+          <span id="bmBalance" class="bm-balance-pill"></span>
+        </div>
+      </aside>
+
+      <!-- CENTER: item grid + live search -->
+      <main class="bm-center">
+        <header class="bm-centerhead">
+          <div>
+            <h2 id="categoryTitle" class="bm-cat-name">Catalog</h2>
+            <span id="categoryCount" class="bm-cat-count">0 items in stock</span>
+          </div>
+          <div class="bm-head-tools">
+            <input id="bmSearch" class="bm-search" type="text" placeholder="Search listings..." autocomplete="off" />
+            <button id="closeBtn" class="bm-close" title="Close (Esc)">ESC</button>
+          </div>
+        </header>
+
+        <div id="bmToast" class="bm-toast" role="status" aria-live="polite"></div>
+
+        <div class="bm-grid-scroll">
+          <div id="itemsContainer" class="bm-grid"></div>
+        </div>
+      </main>
+
+      <!-- RIGHT RAIL: persistent cart (never overlays the grid) -->
+      <aside class="bm-right">
+        <div class="bm-cart-head">
+          <div class="bm-cart-head-art" aria-hidden="true"></div>
+          <div class="bm-cart-head-row">
+            <h2 class="bm-cart-name">Order</h2>
+            <span id="cartCount" class="bm-cart-count">0</span>
+          </div>
+        </div>
+
+        <div id="cartContent" class="bm-cart-scroll"></div>
+
+        <div class="bm-cart-foot">
+          <div class="bm-total-row">
+            <span class="bm-total-label">Total</span>
+            <span id="cartTotal" class="bm-total">$0.00</span>
+          </div>
+          <button id="buyButton" class="bm-buy">
+            <span class="bm-buy-label">Confirm Deal</span>
+          </button>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+<!-- Enhanced NUI scale shim; must load before app scripts. -->
+<script src="rs-uiscale.js"></script>
+<script src="script.js?v=126"></script>
+</body>
+</html>
