@@ -2,6 +2,8 @@
 
 A cinematic black-market dealer and configurable shopping cart for FiveM. This package is supplied with **readable Lua, HTML, CSS, and JavaScript source** under the included free-use license.
 
+[Download ZIP](https://github.com/RealitySucksRP/rs-blackmarket/releases/latest/download/rs-blackmarket.zip) · [GitHub](https://github.com/RealitySucksRP/rs-blackmarket) · [Website](https://realitysucksrp.github.io/) · [Store](https://reality-sucks-rp-webstore.tebex.io/) · [Discord](https://discord.gg/e9V3rPHySx) · [YouTube](https://www.youtube.com/@RealitySucksRP) · [Free scripts](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts) · [Tebex listing](https://reality-sucks-rp-webstore.tebex.io/package/7506182) · [Video preview](https://youtu.be/IRbK0EHCSSY)
+
 ## Requirements
 
 - FiveM server running GTA V Legacy or Enhanced with OneSync enabled.
