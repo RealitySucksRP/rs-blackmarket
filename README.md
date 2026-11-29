@@ -1,8 +1,35 @@
 # RS Black Market — 1.2.6
 
+<p align="center">
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7506182"><img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/75cf8f115f8ff0542a122ed90c280209813a7f2d.png" alt="RS Black Market cover showing the dealer terminal and shopping cart" width="900"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RealitySucksRP/rs-blackmarket/releases/latest/download/rs-blackmarket.zip"><img src="https://img.shields.io/badge/DOWNLOAD-ZIP-238636?style=for-the-badge" alt="Download RS Black Market ZIP from GitHub"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7506182"><img src="https://img.shields.io/badge/GET%20RS%20BLACK%20MARKET-TEBEX-e86621?style=for-the-badge" alt="Get RS Black Market on Tebex"></a>
+  <a href="https://youtu.be/IRbK0EHCSSY"><img src="https://img.shields.io/badge/WATCH-VIDEO%20PREVIEW-a82424?style=for-the-badge" alt="Watch the RS Black Market video preview"></a>
+</p>
+
+<p align="center">
+  <a href="https://reality-sucks-rp-webstore.tebex.io/category/free-scripts"><img src="https://img.shields.io/badge/FREE-SCRIPTS-238636?style=flat-square" alt="Browse free scripts"></a>
+  <a href="https://realitysucksrp.github.io/"><img src="https://img.shields.io/badge/RS-WEBSITE-202830?style=flat-square" alt="RealitySucksRP website"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/"><img src="https://img.shields.io/badge/TEBEX-STORE-b55418?style=flat-square" alt="RealitySucksRP Tebex store"></a>
+  <a href="https://discord.gg/e9V3rPHySx"><img src="https://img.shields.io/badge/JOIN-DISCORD-5865F2?style=flat-square" alt="Join the RealitySucksRP Discord"></a>
+  <a href="https://www.youtube.com/@RealitySucksRP"><img src="https://img.shields.io/badge/RS-YOUTUBE-a82424?style=flat-square" alt="RealitySucksRP YouTube channel"></a>
+  <a href="https://github.com/RealitySucksRP/rs-blackmarket"><img src="https://img.shields.io/badge/VIEW-GITHUB-30363d?style=flat-square" alt="RS Black Market GitHub repository"></a>
+</p>
+
 A cinematic black-market dealer and configurable shopping cart for FiveM. This package is supplied with **readable Lua, HTML, CSS, and JavaScript source** under the included free-use license.
 
-[Download ZIP](https://github.com/RealitySucksRP/rs-blackmarket/releases/latest/download/rs-blackmarket.zip) · [GitHub](https://github.com/RealitySucksRP/rs-blackmarket) · [Website](https://realitysucksrp.github.io/) · [Store](https://reality-sucks-rp-webstore.tebex.io/) · [Discord](https://discord.gg/e9V3rPHySx) · [YouTube](https://www.youtube.com/@RealitySucksRP) · [Free scripts](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts) · [Tebex listing](https://reality-sucks-rp-webstore.tebex.io/package/7506182) · [Video preview](https://youtu.be/IRbK0EHCSSY)
+## Screenshot gallery
+
+| **Dealer storefront** | **Tools and components** |
+|:---:|:---:|
+| <a href="https://dunb17ur4ymx4.cloudfront.net/packages/images/f3d966a276bd7a084f77add515a20bdde9b9af2f.png"><img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/f3d966a276bd7a084f77add515a20bdde9b9af2f.png" alt="Dealer storefront" width="410"></a> | <a href="https://dunb17ur4ymx4.cloudfront.net/packages/images/e44debe09fd058a28d751db314f6c4591a8eb442.png"><img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/e44debe09fd058a28d751db314f6c4591a8eb442.png" alt="Tools and components" width="410"></a> |
+
+| **Vehicle mods** | **Cart and checkout** |
+|:---:|:---:|
+| <a href="https://dunb17ur4ymx4.cloudfront.net/packages/images/8b3077acb788d9400541563e5b17a38521c81f36.png"><img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/8b3077acb788d9400541563e5b17a38521c81f36.png" alt="Vehicle mods" width="410"></a> | <a href="https://dunb17ur4ymx4.cloudfront.net/packages/images/ff0e40cdc8d39a8c60704b544bda4bd795af7cbe.png"><img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/ff0e40cdc8d39a8c60704b544bda4bd795af7cbe.png" alt="Cart and checkout" width="410"></a> |
 
 ## Requirements
 
