@@ -1,7 +1,7 @@
 # RS Black Market — 1.2.6
 
 <p align="center">
-  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7506182"><img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/75cf8f115f8ff0542a122ed90c280209813a7f2d.png" alt="RS Black Market cover showing the dealer terminal and shopping cart" width="900"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7506182"><img src="docs/images/rs-release-cover.webp" alt="RS Black Market cover showing the dealer terminal and shopping cart" width="900"></a>
 </p>
 
 <p align="center">
